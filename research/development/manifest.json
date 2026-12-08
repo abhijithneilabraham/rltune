@@ -1,0 +1,154 @@
+{
+  "config_sha256": "606bf0eee708f139b3c1a3de1e785533c9e68d828414374435984ddc07fac004",
+  "source_sha256": {
+    "__init__.py": "1db7ade0dad75a986fc4f5a81df6048ded6b4c140a68586f817562710ffe9e61",
+    "audit.py": "48488b2b3e24a861e9f038762e30baebd7860c7f47a04ec5c65622b0ea5043de",
+    "benchmark.py": "44278c8f18af3a7aba2089336ff7bb8311f1054bf2459eb9808728b8b2a7839c",
+    "cli.py": "514ae8be7e7c3b505bed847581bd63195042c9349ddc83ca48be8108370fbb96",
+    "diagnostics.py": "ff4cf175fc781518874ec450ce088209b00e770608ca8eac069c4ffc4684041b",
+    "generators.py": "607c1de4978e439dc22a986aa9f57020e4e5864a44558e21c2af57087469b043",
+    "model.py": "146a10bba0792f9942c85969ce2df6f0ef75de3af3e42d4845729bfa32d47ad1",
+    "reference.py": "d0925628411884082cfc2d805d94c1716bed23c40ee7bf432394b4b1f54bab22",
+    "report.py": "d8168d51826311c1ccfa8161d13d2963f2dbf6bddf3cd208f60106abeddeeafc",
+    "selectors.py": "7a8f494ca567f93a4820d953d3529078c65ed862299ccf03ecf567ef8b639ae5"
+  },
+  "split": "development",
+  "protocol": {
+    "version": 1,
+    "families": [
+      "fork",
+      "grid",
+      "inventory"
+    ],
+    "development_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "held_out_seeds": [
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119
+    ],
+    "bins": [
+      10,
+      4
+    ],
+    "coverage": [
+      "uniform",
+      "narrow"
+    ],
+    "episodes": 64,
+    "retrievable_prefix": 64,
+    "budgets": [
+      0,
+      1,
+      2,
+      4,
+      8
+    ],
+    "primary_budget": 4,
+    "bootstrap_replicates": 10000,
+    "analysis_seed": 16061,
+    "fork": {
+      "horizon": 2,
+      "branch_probabilities": [
+        0,
+        0.25,
+        0.75,
+        1
+      ]
+    },
+    "grid": {
+      "horizon": 6,
+      "slip": [
+        0.1,
+        0.2,
+        0.3
+      ],
+      "east_probabilities_top": [
+        0.9,
+        0.7,
+        0.4,
+        0.1
+      ]
+    },
+    "inventory": {
+      "horizon": 8,
+      "capacity": 3,
+      "demand_laws": [
+        [
+          0.25,
+          0.5,
+          0.25
+        ],
+        [
+          0.15,
+          0.5,
+          0.35
+        ]
+      ],
+      "thresholds": [
+        -1,
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "command": [
+    ".venv/bin/rltune",
+    "study",
+    "--config",
+    "research/protocol.json",
+    "--split",
+    "development",
+    "--output",
+    "runs/pilot-final"
+  ],
+  "python": "3.12.3 (main, Apr  9 2024, 16:03:47) [Clang 14.0.0 (clang-1400.0.29.202)]",
+  "platform": "macOS-26.1-arm64-arm-64bit",
+  "versions": {
+    "rltune": "0.1.0",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "threadpoolctl": "3.8.0"
+  },
+  "solver": {
+    "method": "highs",
+    "options": {
+      "primal_feasibility_tolerance": 1e-09,
+      "dual_feasibility_tolerance": 1e-09,
+      "threads": 1
+    },
+    "audit_tolerance": 1e-08
+  },
+  "source_base": "ca75ee2edd621f6dc700ad221ad0aa0ae6d74721",
+  "instances": 60,
+  "rows": 2420,
+  "failures": 0,
+  "false_certificates": 0,
+  "seconds": 23.260986207984388,
+  "peak_rss_bytes": 77119488,
+  "rows_bytes": 1190859,
+  "rows_sha256": "7f1aef62f820d871d14841d48ce58e473612cc95cad2c7ba26bb35b9e2c47daf"
+}

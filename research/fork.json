@@ -1,0 +1,154 @@
+[
+  {
+    "revealed": [],
+    "status": "unresolved",
+    "winner": null,
+    "minimax_policy": "right",
+    "regret": {
+      "left": 0.6000000100000001,
+      "right": 0.40000000999999996
+    },
+    "message": null,
+    "tolerance": 1e-08,
+    "pairs": [
+      {
+        "first": "left",
+        "second": "right",
+        "lower": -0.6000000100000001,
+        "upper": 0.40000000999999996,
+        "status": "reversal",
+        "low_world": [
+          [
+            0.25,
+            0.55
+          ],
+          [
+            0.25,
+            0.0
+          ],
+          [
+            0.55,
+            0.0
+          ]
+        ],
+        "high_world": [
+          [
+            0.5,
+            0.3
+          ],
+          [
+            0.5,
+            0.0
+          ],
+          [
+            0.3,
+            0.0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "revealed": [
+      "left"
+    ],
+    "status": "unresolved",
+    "winner": null,
+    "minimax_policy": "left",
+    "regret": {
+      "left": 0.14000001000011325,
+      "right": 0.3600000100001131
+    },
+    "message": null,
+    "tolerance": 1e-08,
+    "pairs": [
+      {
+        "first": "left",
+        "second": "right",
+        "lower": -0.14000001000011325,
+        "upper": 0.3600000100001131,
+        "status": "reversal",
+        "low_world": [
+          [
+            0.45999999999999996,
+            0.55
+          ],
+          [
+            0.5,
+            0.0
+          ],
+          [
+            0.55,
+            0.0
+          ]
+        ],
+        "high_world": [
+          [
+            0.45999999999999996,
+            0.3
+          ],
+          [
+            0.5,
+            0.0
+          ],
+          [
+            0.3,
+            0.0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "revealed": [
+      "left",
+      "right"
+    ],
+    "status": "certified",
+    "winner": "left",
+    "minimax_policy": "left",
+    "regret": {
+      "left": 0.0,
+      "right": 0.3200000100001506
+    },
+    "message": null,
+    "tolerance": 1e-08,
+    "pairs": [
+      {
+        "first": "left",
+        "second": "right",
+        "lower": 0.3199999899998493,
+        "upper": 0.3200000100001506,
+        "status": "first",
+        "low_world": [
+          [
+            0.45999999999999996,
+            0.3
+          ],
+          [
+            0.5,
+            0.0
+          ],
+          [
+            0.34,
+            0.0
+          ]
+        ],
+        "high_world": [
+          [
+            0.45999999999999996,
+            0.3
+          ],
+          [
+            0.5,
+            0.0
+          ],
+          [
+            0.34,
+            0.0
+          ]
+        ]
+      }
+    ]
+  }
+]

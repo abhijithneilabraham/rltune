@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "families": ["fork", "grid", "inventory"],
+  "development_seeds": [0, 1, 2, 3, 4],
+  "held_out_seeds": [100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119],
+  "bins": [10, 4],
+  "coverage": ["uniform", "narrow"],
+  "episodes": 64,
+  "retrievable_prefix": 64,
+  "budgets": [0, 1, 2, 4, 8],
+  "primary_budget": 4,
+  "bootstrap_replicates": 10000,
+  "analysis_seed": 16061,
+  "fork": {"horizon": 2, "branch_probabilities": [0, 0.25, 0.75, 1]},
+  "grid": {"horizon": 6, "slip": [0.1, 0.2, 0.3], "east_probabilities_top": [0.9, 0.7, 0.4, 0.1]},
+  "inventory": {"horizon": 8, "capacity": 3, "demand_laws": [[0.25, 0.5, 0.25], [0.15, 0.5, 0.35]], "thresholds": [-1, 0, 1, 2]}
+}

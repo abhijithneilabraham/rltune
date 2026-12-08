@@ -1,0 +1,1416 @@
+{
+  "split": "development",
+  "instances": 60,
+  "rows": 2420,
+  "false_certificates": 0,
+  "primary": {
+    "budget": 4,
+    "difference": -0.0019341478947736204,
+    "ci95": [
+      -0.004184501053289459,
+      -0.000355830370121789
+    ],
+    "family_means": {
+      "fork": 0.0,
+      "grid": -0.0026431209244283044,
+      "inventory": -0.0031593227598925564
+    }
+  },
+  "paired": [
+    {
+      "family": "fork",
+      "seed": 0,
+      "cells": 4,
+      "difference": 0.0
+    },
+    {
+      "family": "fork",
+      "seed": 1,
+      "cells": 4,
+      "difference": 0.0
+    },
+    {
+      "family": "fork",
+      "seed": 2,
+      "cells": 4,
+      "difference": 0.0
+    },
+    {
+      "family": "fork",
+      "seed": 3,
+      "cells": 4,
+      "difference": 0.0
+    },
+    {
+      "family": "fork",
+      "seed": 4,
+      "cells": 4,
+      "difference": 0.0
+    },
+    {
+      "family": "grid",
+      "seed": 0,
+      "cells": 4,
+      "difference": -0.0022380808309359046
+    },
+    {
+      "family": "grid",
+      "seed": 1,
+      "cells": 4,
+      "difference": -0.00101331599420282
+    },
+    {
+      "family": "grid",
+      "seed": 2,
+      "cells": 4,
+      "difference": -0.007802138018190788
+    },
+    {
+      "family": "grid",
+      "seed": 3,
+      "cells": 4,
+      "difference": 0.0
+    },
+    {
+      "family": "grid",
+      "seed": 4,
+      "cells": 4,
+      "difference": -0.002162069778812008
+    },
+    {
+      "family": "inventory",
+      "seed": 0,
+      "cells": 4,
+      "difference": 0.0
+    },
+    {
+      "family": "inventory",
+      "seed": 1,
+      "cells": 4,
+      "difference": 0.0
+    },
+    {
+      "family": "inventory",
+      "seed": 2,
+      "cells": 4,
+      "difference": 0.0
+    },
+    {
+      "family": "inventory",
+      "seed": 3,
+      "cells": 4,
+      "difference": 0.0
+    },
+    {
+      "family": "inventory",
+      "seed": 4,
+      "cells": 4,
+      "difference": -0.01579661379946278
+    }
+  ],
+  "curves": [
+    {
+      "family": "fork",
+      "method": "coverage",
+      "budget": 0,
+      "n": 20,
+      "bound": 0.054375002500000005,
+      "true_regret": 0.012923373590112624,
+      "certified_rate": 0.5,
+      "false_certificates": 0
+    },
+    {
+      "family": "fork",
+      "method": "coverage",
+      "budget": 1,
+      "n": 20,
+      "bound": 0.014542891151420356,
+      "true_regret": 0.0024884601717017054,
+      "certified_rate": 0.65,
+      "false_certificates": 0
+    },
+    {
+      "family": "fork",
+      "method": "coverage",
+      "budget": 2,
+      "n": 20,
+      "bound": 0.005613797542489167,
+      "true_regret": 0.0009880758048387416,
+      "certified_rate": 0.85,
+      "false_certificates": 0
+    },
+    {
+      "family": "fork",
+      "method": "coverage",
+      "budget": 4,
+      "n": 20,
+      "bound": 0.0,
+      "true_regret": 0.0,
+      "certified_rate": 1.0,
+      "false_certificates": 0
+    },
+    {
+      "family": "fork",
+      "method": "coverage",
+      "budget": 8,
+      "n": 20,
+      "bound": 0.0,
+      "true_regret": 0.0,
+      "certified_rate": 1.0,
+      "false_certificates": 0
+    },
+    {
+      "family": "fork",
+      "method": "gaussian",
+      "budget": 0,
+      "n": 20,
+      "bound": 0.054375002500000005,
+      "true_regret": 0.012923373590112624,
+      "certified_rate": 0.5,
+      "false_certificates": 0
+    },
+    {
+      "family": "fork",
+      "method": "gaussian",
+      "budget": 1,
+      "n": 20,
+      "bound": 0.015986791427483056,
+      "true_regret": 0.0034948066361452984,
+      "certified_rate": 0.7,
+      "false_certificates": 0
+    },
+    {
+      "family": "fork",
+      "method": "gaussian",
+      "budget": 2,
+      "n": 20,
+      "bound": 0.0,
+      "true_regret": 0.0,
+      "certified_rate": 1.0,
+      "false_certificates": 0
+    },
+    {
+      "family": "fork",
+      "method": "gaussian",
+      "budget": 4,
+      "n": 20,
+      "bound": 0.0,
+      "true_regret": 0.0,
+      "certified_rate": 1.0,
+      "false_certificates": 0
+    },
+    {
+      "family": "fork",
+      "method": "gaussian",
+      "budget": 8,
+      "n": 20,
+      "bound": 0.0,
+      "true_regret": 0.0,
+      "certified_rate": 1.0,
+      "false_certificates": 0
+    },
+    {
+      "family": "fork",
+      "method": "random",
+      "budget": 0,
+      "n": 20,
+      "bound": 0.054375002500000005,
+      "true_regret": 0.012923373590112624,
+      "certified_rate": 0.5,
+      "false_certificates": 0
+    },
+    {
+      "family": "fork",
+      "method": "random",
+      "budget": 1,
+      "n": 20,
+      "bound": 0.024011242532511586,
+      "true_regret": 0.003988844538564669,
+      "certified_rate": 0.7,
+      "false_certificates": 0
+    },
+    {
+      "family": "fork",
+      "method": "random",
+      "budget": 2,
+      "n": 20,
+      "bound": 0.019931365696931536,
+      "true_regret": 0.002982498074121076,
+      "certified_rate": 0.7,
+      "false_certificates": 0
+    },
+    {
+      "family": "fork",
+      "method": "random",
+      "budget": 4,
+      "n": 20,
+      "bound": 0.012826441834267335,
+      "true_regret": 0.0024884601717017054,
+      "certified_rate": 0.7,
+      "false_certificates": 0
+    },
+    {
+      "family": "fork",
+      "method": "random",
+      "budget": 8,
+      "n": 20,
+      "bound": 0.004553497186872727,
+      "true_regret": 0.0004940379024193708,
+      "certified_rate": 0.9,
+      "false_certificates": 0
+    },
+    {
+      "family": "fork",
+      "method": "witness",
+      "budget": 0,
+      "n": 20,
+      "bound": 0.054375002500000005,
+      "true_regret": 0.012923373590112624,
+      "certified_rate": 0.5,
+      "false_certificates": 0
+    },
+    {
+      "family": "fork",
+      "method": "witness",
+      "budget": 1,
+      "n": 20,
+      "bound": 0.015986791427483056,
+      "true_regret": 0.0034948066361452984,
+      "certified_rate": 0.7,
+      "false_certificates": 0
+    },
+    {
+      "family": "fork",
+      "method": "witness",
+      "budget": 2,
+      "n": 20,
+      "bound": 0.0,
+      "true_regret": 0.0,
+      "certified_rate": 1.0,
+      "false_certificates": 0
+    },
+    {
+      "family": "fork",
+      "method": "witness",
+      "budget": 4,
+      "n": 20,
+      "bound": 0.0,
+      "true_regret": 0.0,
+      "certified_rate": 1.0,
+      "false_certificates": 0
+    },
+    {
+      "family": "fork",
+      "method": "witness",
+      "budget": 8,
+      "n": 20,
+      "bound": 0.0,
+      "true_regret": 0.0,
+      "certified_rate": 1.0,
+      "false_certificates": 0
+    },
+    {
+      "family": "grid",
+      "method": "coverage",
+      "budget": 0,
+      "n": 20,
+      "bound": 0.028364231247733334,
+      "true_regret": 0.0013132943645472704,
+      "certified_rate": 0.2,
+      "false_certificates": 0
+    },
+    {
+      "family": "grid",
+      "method": "coverage",
+      "budget": 1,
+      "n": 20,
+      "bound": 0.022064112147130034,
+      "true_regret": 0.0013132943645472704,
+      "certified_rate": 0.2,
+      "false_certificates": 0
+    },
+    {
+      "family": "grid",
+      "method": "coverage",
+      "budget": 2,
+      "n": 20,
+      "bound": 0.016825252449574647,
+      "true_regret": 0.0009849707734104528,
+      "certified_rate": 0.25,
+      "false_certificates": 0
+    },
+    {
+      "family": "grid",
+      "method": "coverage",
+      "budget": 4,
+      "n": 20,
+      "bound": 0.010836717045067484,
+      "true_regret": 0.0009849707734104528,
+      "certified_rate": 0.4,
+      "false_certificates": 0
+    },
+    {
+      "family": "grid",
+      "method": "coverage",
+      "budget": 8,
+      "n": 20,
+      "bound": 0.001488919190765665,
+      "true_regret": 0.0003283235911368176,
+      "certified_rate": 0.85,
+      "false_certificates": 0
+    },
+    {
+      "family": "grid",
+      "method": "gaussian",
+      "budget": 0,
+      "n": 20,
+      "bound": 0.028364231247733334,
+      "true_regret": 0.0013132943645472704,
+      "certified_rate": 0.2,
+      "false_certificates": 0
+    },
+    {
+      "family": "grid",
+      "method": "gaussian",
+      "budget": 1,
+      "n": 20,
+      "bound": 0.011215243289079229,
+      "true_regret": 0.0006566471822736352,
+      "certified_rate": 0.3,
+      "false_certificates": 0
+    },
+    {
+      "family": "grid",
+      "method": "gaussian",
+      "budget": 2,
+      "n": 20,
+      "bound": 0.004888694595165532,
+      "true_regret": 0.0,
+      "certified_rate": 0.55,
+      "false_certificates": 0
+    },
+    {
+      "family": "grid",
+      "method": "gaussian",
+      "budget": 4,
+      "n": 20,
+      "bound": 0.0015980967041684397,
+      "true_regret": 0.0,
+      "certified_rate": 0.85,
+      "false_certificates": 0
+    },
+    {
+      "family": "grid",
+      "method": "gaussian",
+      "budget": 8,
+      "n": 20,
+      "bound": 0.0,
+      "true_regret": 0.0,
+      "certified_rate": 1.0,
+      "false_certificates": 0
+    },
+    {
+      "family": "grid",
+      "method": "random",
+      "budget": 0,
+      "n": 20,
+      "bound": 0.028364231247733334,
+      "true_regret": 0.0013132943645472704,
+      "certified_rate": 0.2,
+      "false_certificates": 0
+    },
+    {
+      "family": "grid",
+      "method": "random",
+      "budget": 1,
+      "n": 20,
+      "bound": 0.019856339536218952,
+      "true_regret": 0.0013132943645472704,
+      "certified_rate": 0.2,
+      "false_certificates": 0
+    },
+    {
+      "family": "grid",
+      "method": "random",
+      "budget": 2,
+      "n": 20,
+      "bound": 0.01559288423655959,
+      "true_regret": 0.0009849707734104528,
+      "certified_rate": 0.2,
+      "false_certificates": 0
+    },
+    {
+      "family": "grid",
+      "method": "random",
+      "budget": 4,
+      "n": 20,
+      "bound": 0.009337430387268015,
+      "true_regret": 0.0006566471822736352,
+      "certified_rate": 0.4,
+      "false_certificates": 0
+    },
+    {
+      "family": "grid",
+      "method": "random",
+      "budget": 8,
+      "n": 20,
+      "bound": 0.002823926516411882,
+      "true_regret": 0.0003283235911368176,
+      "certified_rate": 0.75,
+      "false_certificates": 0
+    },
+    {
+      "family": "grid",
+      "method": "witness",
+      "budget": 0,
+      "n": 20,
+      "bound": 0.028364231247733334,
+      "true_regret": 0.0013132943645472704,
+      "certified_rate": 0.2,
+      "false_certificates": 0
+    },
+    {
+      "family": "grid",
+      "method": "witness",
+      "budget": 1,
+      "n": 20,
+      "bound": 0.016399984628674247,
+      "true_regret": 0.0006566471822736352,
+      "certified_rate": 0.25,
+      "false_certificates": 0
+    },
+    {
+      "family": "grid",
+      "method": "witness",
+      "budget": 2,
+      "n": 20,
+      "bound": 0.010586894002303868,
+      "true_regret": 0.0003283235911368176,
+      "certified_rate": 0.35,
+      "false_certificates": 0
+    },
+    {
+      "family": "grid",
+      "method": "witness",
+      "budget": 4,
+      "n": 20,
+      "bound": 0.004241217628596744,
+      "true_regret": 0.0003283235911368176,
+      "certified_rate": 0.65,
+      "false_certificates": 0
+    },
+    {
+      "family": "grid",
+      "method": "witness",
+      "budget": 8,
+      "n": 20,
+      "bound": 0.0006217164876049289,
+      "true_regret": 0.0,
+      "certified_rate": 0.9,
+      "false_certificates": 0
+    },
+    {
+      "family": "inventory",
+      "method": "coverage",
+      "budget": 0,
+      "n": 20,
+      "bound": 0.05020179030190212,
+      "true_regret": 0.0,
+      "certified_rate": 0.5,
+      "false_certificates": 0
+    },
+    {
+      "family": "inventory",
+      "method": "coverage",
+      "budget": 1,
+      "n": 20,
+      "bound": 0.01070194081869456,
+      "true_regret": 0.0,
+      "certified_rate": 0.9,
+      "false_certificates": 0
+    },
+    {
+      "family": "inventory",
+      "method": "coverage",
+      "budget": 2,
+      "n": 20,
+      "bound": 0.010568351452389364,
+      "true_regret": 0.0,
+      "certified_rate": 0.9,
+      "false_certificates": 0
+    },
+    {
+      "family": "inventory",
+      "method": "coverage",
+      "budget": 4,
+      "n": 20,
+      "bound": 0.0,
+      "true_regret": 0.0,
+      "certified_rate": 1.0,
+      "false_certificates": 0
+    },
+    {
+      "family": "inventory",
+      "method": "coverage",
+      "budget": 8,
+      "n": 20,
+      "bound": 0.0,
+      "true_regret": 0.0,
+      "certified_rate": 1.0,
+      "false_certificates": 0
+    },
+    {
+      "family": "inventory",
+      "method": "gaussian",
+      "budget": 0,
+      "n": 20,
+      "bound": 0.05020179030190212,
+      "true_regret": 0.0,
+      "certified_rate": 0.5,
+      "false_certificates": 0
+    },
+    {
+      "family": "inventory",
+      "method": "gaussian",
+      "budget": 1,
+      "n": 20,
+      "bound": 0.002135973438492659,
+      "true_regret": 0.0,
+      "certified_rate": 0.95,
+      "false_certificates": 0
+    },
+    {
+      "family": "inventory",
+      "method": "gaussian",
+      "budget": 2,
+      "n": 20,
+      "bound": 0.0,
+      "true_regret": 0.0,
+      "certified_rate": 1.0,
+      "false_certificates": 0
+    },
+    {
+      "family": "inventory",
+      "method": "gaussian",
+      "budget": 4,
+      "n": 20,
+      "bound": 0.0,
+      "true_regret": 0.0,
+      "certified_rate": 1.0,
+      "false_certificates": 0
+    },
+    {
+      "family": "inventory",
+      "method": "gaussian",
+      "budget": 8,
+      "n": 20,
+      "bound": 0.0,
+      "true_regret": 0.0,
+      "certified_rate": 1.0,
+      "false_certificates": 0
+    },
+    {
+      "family": "inventory",
+      "method": "random",
+      "budget": 0,
+      "n": 20,
+      "bound": 0.05020179030190212,
+      "true_regret": 0.0,
+      "certified_rate": 0.5,
+      "false_certificates": 0
+    },
+    {
+      "family": "inventory",
+      "method": "random",
+      "budget": 1,
+      "n": 20,
+      "bound": 0.026986387423959847,
+      "true_regret": 0.0,
+      "certified_rate": 0.65,
+      "false_certificates": 0
+    },
+    {
+      "family": "inventory",
+      "method": "random",
+      "budget": 2,
+      "n": 20,
+      "bound": 0.015256595721351953,
+      "true_regret": 0.0,
+      "certified_rate": 0.75,
+      "false_certificates": 0
+    },
+    {
+      "family": "inventory",
+      "method": "random",
+      "budget": 4,
+      "n": 20,
+      "bound": 0.0016421757921551879,
+      "true_regret": 0.0,
+      "certified_rate": 0.95,
+      "false_certificates": 0
+    },
+    {
+      "family": "inventory",
+      "method": "random",
+      "budget": 8,
+      "n": 20,
+      "bound": 0.0,
+      "true_regret": 0.0,
+      "certified_rate": 1.0,
+      "false_certificates": 0
+    },
+    {
+      "family": "inventory",
+      "method": "witness",
+      "budget": 0,
+      "n": 20,
+      "bound": 0.05020179030190212,
+      "true_regret": 0.0,
+      "certified_rate": 0.5,
+      "false_certificates": 0
+    },
+    {
+      "family": "inventory",
+      "method": "witness",
+      "budget": 1,
+      "n": 20,
+      "bound": 0.028513882449934497,
+      "true_regret": 0.0,
+      "certified_rate": 0.6,
+      "false_certificates": 0
+    },
+    {
+      "family": "inventory",
+      "method": "witness",
+      "budget": 2,
+      "n": 20,
+      "bound": 0.008452411325853056,
+      "true_regret": 0.0,
+      "certified_rate": 0.8,
+      "false_certificates": 0
+    },
+    {
+      "family": "inventory",
+      "method": "witness",
+      "budget": 4,
+      "n": 20,
+      "bound": 0.0031593227598925564,
+      "true_regret": 0.0,
+      "certified_rate": 0.95,
+      "false_certificates": 0
+    },
+    {
+      "family": "inventory",
+      "method": "witness",
+      "budget": 8,
+      "n": 20,
+      "bound": 0.0,
+      "true_regret": 0.0,
+      "certified_rate": 1.0,
+      "false_certificates": 0
+    }
+  ],
+  "reference_points": [
+    {
+      "family": "fork",
+      "method": "all_scores",
+      "budget": 64,
+      "n": 20,
+      "bound": 0.0,
+      "true_regret": 0.0,
+      "certified_rate": 1.0,
+      "false_certificates": 0
+    },
+    {
+      "family": "fork",
+      "method": "hindsight",
+      "budget": 4,
+      "n": 20,
+      "bound": 0.0,
+      "true_regret": 0.0,
+      "certified_rate": 1.0,
+      "false_certificates": 0
+    },
+    {
+      "family": "fork",
+      "method": "interval",
+      "budget": 0,
+      "n": 20,
+      "bound": 0.054375002500000005,
+      "true_regret": 0.012923373590112624,
+      "certified_rate": 0.5,
+      "false_certificates": 0
+    },
+    {
+      "family": "fork",
+      "method": "midpoints",
+      "budget": 0,
+      "n": 20,
+      "bound": 0.0725000025,
+      "true_regret": 0.0,
+      "certified_rate": 0.0,
+      "false_certificates": 0
+    },
+    {
+      "family": "fork",
+      "method": "oracle",
+      "budget": 0,
+      "n": 20,
+      "bound": null,
+      "true_regret": 0.0,
+      "certified_rate": 0.0,
+      "false_certificates": 0
+    },
+    {
+      "family": "grid",
+      "method": "all_scores",
+      "budget": 64,
+      "n": 20,
+      "bound": 0.0,
+      "true_regret": 0.0,
+      "certified_rate": 1.0,
+      "false_certificates": 0
+    },
+    {
+      "family": "grid",
+      "method": "interval",
+      "budget": 0,
+      "n": 20,
+      "bound": 0.028364231247733334,
+      "true_regret": 0.0013132943645472704,
+      "certified_rate": 0.2,
+      "false_certificates": 0
+    },
+    {
+      "family": "grid",
+      "method": "midpoints",
+      "budget": 0,
+      "n": 20,
+      "bound": 0.028364231247733334,
+      "true_regret": 0.0013132943645472704,
+      "certified_rate": 0.0,
+      "false_certificates": 0
+    },
+    {
+      "family": "grid",
+      "method": "oracle",
+      "budget": 0,
+      "n": 20,
+      "bound": null,
+      "true_regret": 0.0,
+      "certified_rate": 0.0,
+      "false_certificates": 0
+    },
+    {
+      "family": "inventory",
+      "method": "all_scores",
+      "budget": 64,
+      "n": 20,
+      "bound": 0.0,
+      "true_regret": 0.0,
+      "certified_rate": 1.0,
+      "false_certificates": 0
+    },
+    {
+      "family": "inventory",
+      "method": "interval",
+      "budget": 0,
+      "n": 20,
+      "bound": 0.05020179030190212,
+      "true_regret": 0.0,
+      "certified_rate": 0.5,
+      "false_certificates": 0
+    },
+    {
+      "family": "inventory",
+      "method": "midpoints",
+      "budget": 0,
+      "n": 20,
+      "bound": 0.05020179030190212,
+      "true_regret": 0.0,
+      "certified_rate": 0.0,
+      "false_certificates": 0
+    },
+    {
+      "family": "inventory",
+      "method": "oracle",
+      "budget": 0,
+      "n": 20,
+      "bound": null,
+      "true_regret": 0.0,
+      "certified_rate": 0.0,
+      "false_certificates": 0
+    }
+  ],
+  "conditions_at_primary_budget": [
+    {
+      "family": "fork",
+      "bins": 4,
+      "coverage": "narrow",
+      "method": "coverage",
+      "n": 5,
+      "bound": 0.0,
+      "true_regret": 0.0,
+      "certified_rate": 1.0,
+      "false_certificates": 0
+    },
+    {
+      "family": "fork",
+      "bins": 4,
+      "coverage": "narrow",
+      "method": "gaussian",
+      "n": 5,
+      "bound": 0.0,
+      "true_regret": 0.0,
+      "certified_rate": 1.0,
+      "false_certificates": 0
+    },
+    {
+      "family": "fork",
+      "bins": 4,
+      "coverage": "narrow",
+      "method": "random",
+      "n": 5,
+      "bound": 0.024473581854957162,
+      "true_regret": 0.005013461662613114,
+      "certified_rate": 0.6,
+      "false_certificates": 0
+    },
+    {
+      "family": "fork",
+      "bins": 4,
+      "coverage": "narrow",
+      "method": "witness",
+      "n": 5,
+      "bound": 0.0,
+      "true_regret": 0.0,
+      "certified_rate": 1.0,
+      "false_certificates": 0
+    },
+    {
+      "family": "fork",
+      "bins": 4,
+      "coverage": "uniform",
+      "method": "coverage",
+      "n": 5,
+      "bound": 0.0,
+      "true_regret": 0.0,
+      "certified_rate": 1.0,
+      "false_certificates": 0
+    },
+    {
+      "family": "fork",
+      "bins": 4,
+      "coverage": "uniform",
+      "method": "gaussian",
+      "n": 5,
+      "bound": 0.0,
+      "true_regret": 0.0,
+      "certified_rate": 1.0,
+      "false_certificates": 0
+    },
+    {
+      "family": "fork",
+      "bins": 4,
+      "coverage": "uniform",
+      "method": "random",
+      "n": 5,
+      "bound": 0.014796410896610452,
+      "true_regret": 0.0029642274145162246,
+      "certified_rate": 0.6,
+      "false_certificates": 0
+    },
+    {
+      "family": "fork",
+      "bins": 4,
+      "coverage": "uniform",
+      "method": "witness",
+      "n": 5,
+      "bound": 0.0,
+      "true_regret": 0.0,
+      "certified_rate": 1.0,
+      "false_certificates": 0
+    },
+    {
+      "family": "fork",
+      "bins": 10,
+      "coverage": "narrow",
+      "method": "coverage",
+      "n": 5,
+      "bound": 0.0,
+      "true_regret": 0.0,
+      "certified_rate": 1.0,
+      "false_certificates": 0
+    },
+    {
+      "family": "fork",
+      "bins": 10,
+      "coverage": "narrow",
+      "method": "gaussian",
+      "n": 5,
+      "bound": 0.0,
+      "true_regret": 0.0,
+      "certified_rate": 1.0,
+      "false_certificates": 0
+    },
+    {
+      "family": "fork",
+      "bins": 10,
+      "coverage": "narrow",
+      "method": "random",
+      "n": 5,
+      "bound": 0.007231994373745448,
+      "true_regret": 0.0009880758048387416,
+      "certified_rate": 0.8,
+      "false_certificates": 0
+    },
+    {
+      "family": "fork",
+      "bins": 10,
+      "coverage": "narrow",
+      "method": "witness",
+      "n": 5,
+      "bound": 0.0,
+      "true_regret": 0.0,
+      "certified_rate": 1.0,
+      "false_certificates": 0
+    },
+    {
+      "family": "fork",
+      "bins": 10,
+      "coverage": "uniform",
+      "method": "coverage",
+      "n": 5,
+      "bound": 0.0,
+      "true_regret": 0.0,
+      "certified_rate": 1.0,
+      "false_certificates": 0
+    },
+    {
+      "family": "fork",
+      "bins": 10,
+      "coverage": "uniform",
+      "method": "gaussian",
+      "n": 5,
+      "bound": 0.0,
+      "true_regret": 0.0,
+      "certified_rate": 1.0,
+      "false_certificates": 0
+    },
+    {
+      "family": "fork",
+      "bins": 10,
+      "coverage": "uniform",
+      "method": "random",
+      "n": 5,
+      "bound": 0.004803780211756278,
+      "true_regret": 0.0009880758048387416,
+      "certified_rate": 0.8,
+      "false_certificates": 0
+    },
+    {
+      "family": "fork",
+      "bins": 10,
+      "coverage": "uniform",
+      "method": "witness",
+      "n": 5,
+      "bound": 0.0,
+      "true_regret": 0.0,
+      "certified_rate": 1.0,
+      "false_certificates": 0
+    },
+    {
+      "family": "grid",
+      "bins": 4,
+      "coverage": "narrow",
+      "method": "coverage",
+      "n": 5,
+      "bound": 0.016055013901695014,
+      "true_regret": 0.0013132943645472704,
+      "certified_rate": 0.2,
+      "false_certificates": 0
+    },
+    {
+      "family": "grid",
+      "bins": 4,
+      "coverage": "narrow",
+      "method": "gaussian",
+      "n": 5,
+      "bound": 0.00539032264709015,
+      "true_regret": 0.0,
+      "certified_rate": 0.6,
+      "false_certificates": 0
+    },
+    {
+      "family": "grid",
+      "bins": 4,
+      "coverage": "narrow",
+      "method": "random",
+      "n": 5,
+      "bound": 0.019313008419655407,
+      "true_regret": 0.0013132943645472704,
+      "certified_rate": 0.0,
+      "false_certificates": 0
+    },
+    {
+      "family": "grid",
+      "bins": 4,
+      "coverage": "narrow",
+      "method": "witness",
+      "n": 5,
+      "bound": 0.011495962540327165,
+      "true_regret": 0.0013132943645472704,
+      "certified_rate": 0.2,
+      "false_certificates": 0
+    },
+    {
+      "family": "grid",
+      "bins": 4,
+      "coverage": "uniform",
+      "method": "coverage",
+      "n": 5,
+      "bound": 0.020930876652782253,
+      "true_regret": 0.0013132943645472704,
+      "certified_rate": 0.0,
+      "false_certificates": 0
+    },
+    {
+      "family": "grid",
+      "bins": 4,
+      "coverage": "uniform",
+      "method": "gaussian",
+      "n": 5,
+      "bound": 0.0,
+      "true_regret": 0.0,
+      "certified_rate": 1.0,
+      "false_certificates": 0
+    },
+    {
+      "family": "grid",
+      "bins": 4,
+      "coverage": "uniform",
+      "method": "random",
+      "n": 5,
+      "bound": 0.011858286559604258,
+      "true_regret": 0.0013132943645472704,
+      "certified_rate": 0.2,
+      "false_certificates": 0
+    },
+    {
+      "family": "grid",
+      "bins": 4,
+      "coverage": "uniform",
+      "method": "witness",
+      "n": 5,
+      "bound": 0.0034583188454652926,
+      "true_regret": 0.0,
+      "certified_rate": 0.8,
+      "false_certificates": 0
+    },
+    {
+      "family": "grid",
+      "bins": 10,
+      "coverage": "narrow",
+      "method": "coverage",
+      "n": 5,
+      "bound": 0.001421642530169,
+      "true_regret": 0.0,
+      "certified_rate": 0.8,
+      "false_certificates": 0
+    },
+    {
+      "family": "grid",
+      "bins": 10,
+      "coverage": "narrow",
+      "method": "gaussian",
+      "n": 5,
+      "bound": 0.0010020641695836093,
+      "true_regret": 0.0,
+      "certified_rate": 0.8,
+      "false_certificates": 0
+    },
+    {
+      "family": "grid",
+      "bins": 10,
+      "coverage": "narrow",
+      "method": "random",
+      "n": 5,
+      "bound": 0.003415014376881726,
+      "true_regret": 0.0,
+      "certified_rate": 0.6,
+      "false_certificates": 0
+    },
+    {
+      "family": "grid",
+      "bins": 10,
+      "coverage": "narrow",
+      "method": "witness",
+      "n": 5,
+      "bound": 0.001421642530169,
+      "true_regret": 0.0,
+      "certified_rate": 0.8,
+      "false_certificates": 0
+    },
+    {
+      "family": "grid",
+      "bins": 10,
+      "coverage": "uniform",
+      "method": "coverage",
+      "n": 5,
+      "bound": 0.0049393350956236735,
+      "true_regret": 0.0013132943645472704,
+      "certified_rate": 0.6,
+      "false_certificates": 0
+    },
+    {
+      "family": "grid",
+      "bins": 10,
+      "coverage": "uniform",
+      "method": "gaussian",
+      "n": 5,
+      "bound": 0.0,
+      "true_regret": 0.0,
+      "certified_rate": 1.0,
+      "false_certificates": 0
+    },
+    {
+      "family": "grid",
+      "bins": 10,
+      "coverage": "uniform",
+      "method": "random",
+      "n": 5,
+      "bound": 0.002763412192930674,
+      "true_regret": 0.0,
+      "certified_rate": 0.8,
+      "false_certificates": 0
+    },
+    {
+      "family": "grid",
+      "bins": 10,
+      "coverage": "uniform",
+      "method": "witness",
+      "n": 5,
+      "bound": 0.0005889465984255202,
+      "true_regret": 0.0,
+      "certified_rate": 0.8,
+      "false_certificates": 0
+    },
+    {
+      "family": "inventory",
+      "bins": 4,
+      "coverage": "narrow",
+      "method": "coverage",
+      "n": 5,
+      "bound": 0.0,
+      "true_regret": 0.0,
+      "certified_rate": 1.0,
+      "false_certificates": 0
+    },
+    {
+      "family": "inventory",
+      "bins": 4,
+      "coverage": "narrow",
+      "method": "gaussian",
+      "n": 5,
+      "bound": 0.0,
+      "true_regret": 0.0,
+      "certified_rate": 1.0,
+      "false_certificates": 0
+    },
+    {
+      "family": "inventory",
+      "bins": 4,
+      "coverage": "narrow",
+      "method": "random",
+      "n": 5,
+      "bound": 0.0,
+      "true_regret": 0.0,
+      "certified_rate": 1.0,
+      "false_certificates": 0
+    },
+    {
+      "family": "inventory",
+      "bins": 4,
+      "coverage": "narrow",
+      "method": "witness",
+      "n": 5,
+      "bound": 0.0,
+      "true_regret": 0.0,
+      "certified_rate": 1.0,
+      "false_certificates": 0
+    },
+    {
+      "family": "inventory",
+      "bins": 4,
+      "coverage": "uniform",
+      "method": "coverage",
+      "n": 5,
+      "bound": 0.0,
+      "true_regret": 0.0,
+      "certified_rate": 1.0,
+      "false_certificates": 0
+    },
+    {
+      "family": "inventory",
+      "bins": 4,
+      "coverage": "uniform",
+      "method": "gaussian",
+      "n": 5,
+      "bound": 0.0,
+      "true_regret": 0.0,
+      "certified_rate": 1.0,
+      "false_certificates": 0
+    },
+    {
+      "family": "inventory",
+      "bins": 4,
+      "coverage": "uniform",
+      "method": "random",
+      "n": 5,
+      "bound": 0.006568703168620751,
+      "true_regret": 0.0,
+      "certified_rate": 0.8,
+      "false_certificates": 0
+    },
+    {
+      "family": "inventory",
+      "bins": 4,
+      "coverage": "uniform",
+      "method": "witness",
+      "n": 5,
+      "bound": 0.012637291039570226,
+      "true_regret": 0.0,
+      "certified_rate": 0.8,
+      "false_certificates": 0
+    },
+    {
+      "family": "inventory",
+      "bins": 10,
+      "coverage": "narrow",
+      "method": "coverage",
+      "n": 5,
+      "bound": 0.0,
+      "true_regret": 0.0,
+      "certified_rate": 1.0,
+      "false_certificates": 0
+    },
+    {
+      "family": "inventory",
+      "bins": 10,
+      "coverage": "narrow",
+      "method": "gaussian",
+      "n": 5,
+      "bound": 0.0,
+      "true_regret": 0.0,
+      "certified_rate": 1.0,
+      "false_certificates": 0
+    },
+    {
+      "family": "inventory",
+      "bins": 10,
+      "coverage": "narrow",
+      "method": "random",
+      "n": 5,
+      "bound": 0.0,
+      "true_regret": 0.0,
+      "certified_rate": 1.0,
+      "false_certificates": 0
+    },
+    {
+      "family": "inventory",
+      "bins": 10,
+      "coverage": "narrow",
+      "method": "witness",
+      "n": 5,
+      "bound": 0.0,
+      "true_regret": 0.0,
+      "certified_rate": 1.0,
+      "false_certificates": 0
+    },
+    {
+      "family": "inventory",
+      "bins": 10,
+      "coverage": "uniform",
+      "method": "coverage",
+      "n": 5,
+      "bound": 0.0,
+      "true_regret": 0.0,
+      "certified_rate": 1.0,
+      "false_certificates": 0
+    },
+    {
+      "family": "inventory",
+      "bins": 10,
+      "coverage": "uniform",
+      "method": "gaussian",
+      "n": 5,
+      "bound": 0.0,
+      "true_regret": 0.0,
+      "certified_rate": 1.0,
+      "false_certificates": 0
+    },
+    {
+      "family": "inventory",
+      "bins": 10,
+      "coverage": "uniform",
+      "method": "random",
+      "n": 5,
+      "bound": 0.0,
+      "true_regret": 0.0,
+      "certified_rate": 1.0,
+      "false_certificates": 0
+    },
+    {
+      "family": "inventory",
+      "bins": 10,
+      "coverage": "uniform",
+      "method": "witness",
+      "n": 5,
+      "bound": 0.0,
+      "true_regret": 0.0,
+      "certified_rate": 1.0,
+      "false_certificates": 0
+    }
+  ],
+  "descriptive_margin": {
+    "margin \u2265 0.025": {
+      "n": 36,
+      "difference": -0.0017551793110514202
+    },
+    "margin < 0.025": {
+      "n": 24,
+      "difference": -0.00220260077035692
+    }
+  },
+  "descriptive_rank": {
+    "4": {
+      "n": 10,
+      "difference": 0.0
+    },
+    "3": {
+      "n": 10,
+      "difference": 0.0
+    },
+    "12": {
+      "n": 18,
+      "difference": -0.00293680102714256
+    },
+    "11": {
+      "n": 2,
+      "difference": 0.0
+    },
+    "8": {
+      "n": 18,
+      "difference": -0.0035103586221028405
+    },
+    "7": {
+      "n": 2,
+      "difference": 0.0
+    }
+  },
+  "lookups_saved_at_both_certified": {
+    "n": 58,
+    "eligible_instances": 60,
+    "mean_gaussian_minus_witness": -0.5689655172413793
+  }
+}
